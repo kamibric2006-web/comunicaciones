@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOSOTRAS - COMUNICACION ASERTIVA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <div class="top-pink-bar"></div>
+
+  
+  <header class="navbar">
+    <div class="brand-badge">
+      <span>✦ COMUNICACIÓN</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">INICIO</a>
+      <a href="tematica.html">TEMATICA</a>
+      <a href="nosotras.html" class="active-link">NOSOTRAS</a>
+      <a href="evidencias.html">EVIDENCIAS</a>
+      <a href="reflexion.html">REFLEXION</a>
+    </nav>
+
+    <button class="menu-icon" id="menuToggle" aria-label="Abrir panel">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="header-line"></div>
+
+  
+  <aside class="side-panel" id="sidePanel">
+    <div class="panel-header">
+      <span>RINCÓN DE CHARLA</span>
+      <button class="close-panel" id="closePanel" aria-label="Cerrar panel">✕</button>
+    </div>
+
+    <div class="panel-tip-box">
+      <span class="panel-mini-label">TIP DEL DÍA</span>
+      <p id="panelTipText">Decir "no" o pedir ayuda a tiempo también es comunicarte bien.</p>
+      <button type="button" class="panel-action-btn" id="nextTipBtn">Otro tip ↻</button>
+    </div>
+
+    <div class="panel-compare-box">
+      <span class="panel-mini-label">EN LA VIDA REAL</span>
+      <p class="msg-before">X "No entendiste nada, hazlo otra vez."</p>
+      <p class="msg-after">✔ "¿Revisamos juntos esta parte para que quede claro?"</p>
+    </div>
+  </aside>
+
+  
+  <main id="nosotras" class="tematica-section">
+
+    
+    <section class="duo-intro-card">
+      <div class="duo-text-col">
+        <span class="tematica-badge">✦ TRABAJO EN EQUIPO</span>
+        <h2>COMUNICARNOS BIEN HACE LA DIFERENCIA</h2>
+        <p>
+          Nosotras creemos que un buen equipo no es donde todos piensan igual, sino donde hay confianza para hablar claro, escuchar sin juzgar y construir juntas. Entre las dos elegimos la temática de Snoopy, buscamos las imágenes y fuimos dándole forma a esta página aplicándolo todo desde la comunicación asertiva: sin suposiciones, sin indirectas y apoyándonos en cada paso.
+        </p>
+      </div>
+
+      <div class="duo-img-col">
+        <img src="/img/Snoopy and Woodstock Smart.jpg" alt="Snoopy y Woodstock juntos" class="duo-floating-img">
+      </div>
+    </section>
+
+    
+    <div class="tematica-header" style="margin-top: 48px;">
+      <span class="tematica-badge">✦ PRESIONA UN PERSONAJE PARA CONOCERNOS</span>
+      <h2>NUESTRO DÚO: SNOOPY & WOODSTOCK</h2>
+      <p>Toca a Snoopy o a Woodstock para leer lo que cuenta cada una abajo; vuelve a presionar para ocultarlo.</p>
+    </div>
+
+    <div class="duo-selector-grid">
+
+      
+      <button type="button" class="character-card" data-person="snoopy" aria-pressed="false">
+        <div class="character-avatar-wrap">
+          <img src="/img/[2813] Avatar 𓂃꙳⋆.jpg" alt="Snoopy - Karol" class="character-avatar">
+        </div>
+        <span class="think-tag">🐾 SNOOPY</span>
+        <h3>Karol Briceño</h3>
+      </button>
+
+      
+      <button type="button" class="character-card" data-person="woodstock" aria-pressed="false">
+        <div class="character-avatar-wrap">
+          <img src="/img/[2813] Avatar 𓂃꙳⋆ (1).jpg" alt="Woodstock - Amiga" class="character-avatar">
+        </div>
+        <span class="think-tag">🐤 WOODSTOCK</span>
+        <h3>Mariana Hoyos</h3>
+      </button>
+
+    </div>
+
+    
+    <div class="character-bottom-panel" id="characterBottomPanel">
+      <div class="bottom-info-header">
+        <span class="argue-tag" id="bottomRoleTag">🐾 SNOOPY</span>
+        <button type="button" class="close-bottom-info" id="closeBottomInfo" aria-label="Ocultar información">✕</button>
+      </div>
+      <h3 id="bottomPersonName">Karol Briceño</h3>
+      <p id="bottomPersonText"></p>
+      <p id="bottomPersonExtra" class="bottom-extra-note"></p>
+    </div>
+
+   
+    <div class="tematica-header" style="margin-top: 54px;">
+      <span class="tematica-badge">✦ NUESTRO ESTILO</span>
+      <h2>¿CÓMO ES NUESTRA COMUNICACIÓN?</h2>
+      <p>Así llevamos a la práctica la comunicación asertiva mientras creamos este proyecto juntas.</p>
+    </div>
+
+    <div class="tematica-grid">
+      <article class="snoopy-topic-card">
+        <h3>100% Asertiva y directa</h3>
+        <p>
+          Nos decimos las cosas de frente pero con cariño y respeto. Si algo no nos convence del diseño o del texto, lo hablamos sin rodeos y buscamos una mejor opción juntas.
+        </p>
+      </article>
+
+      <article class="snoopy-topic-card">
+        <h3>Escucha y feedback real</h3>
+        <p>
+          Ninguna impone su idea; nos escuchamos de verdad. Cuando una propone algo, la otra aporta su punto de vista con sinceridad para que el resultado quede mucho mejor.
+        </p>
+      </article>
+
+      <article class="snoopy-topic-card">
+        <h3>Acuerdos y cero enredos</h3>
+        <p>
+          Nos organizamos repartiendo bien los tiempos: mientras una avanza en el código, la otra revisa información e ideas, manteniendo siempre claridad en lo que toca hacer.
+        </p>
+      </article>
+    </div>
+
+    
+    <div class="reto-note-card">
+      <span class="tematica-badge">✎ LO QUE NOS FUNCIONA</span>
+      <h3>Dos cabezas pensando y comunicándose bien</h3>
+      <p>
+        Al igual que Snoopy y Woodstock, no necesitamos hablar de más para entendernos. Con respeto, buena actitud y comunicación asertiva logramos unir ideas, corregir detalles a tiempo y disfrutar todo el proceso sin estrés.
+      </p>
+    </div>
+
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sidePanel = document.getElementById('sidePanel');
+    const closePanel = document.getElementById('closePanel');
+    const nextTipBtn = document.getElementById('nextTipBtn');
+    const panelTipText = document.getElementById('panelTipText');
+
+    const tips = [
+      'Decir "no" o pedir ayuda a tiempo también es comunicarte bien.',
+      'A veces el problema no es lo que dices, sino el tono con el que lo escribes.',
+      'Escuchar de verdad significa esperar a entender antes de responder.',
+      'Preguntar "¿me expliqué bien?" evita más enredos de los que parece.'
+    ];
+    let tipIndex = 0;
+
+    menuToggle.addEventListener('click', () => {
+      sidePanel.classList.toggle('open');
+    });
+
+    closePanel.addEventListener('click', () => {
+      sidePanel.classList.remove('open');
+    });
+
+    nextTipBtn.addEventListener('click', () => {
+      tipIndex = (tipIndex + 1) % tips.length;
+      panelTipText.textContent = tips[tipIndex];
+    });
+
+    
+    const peopleData = {
+      snoopy: {
+        tag: '🐾 SNOOPY · DESARROLLO Y ESTRUCTURA',
+        name: 'Karol Briceño',
+        text: 'Yo me encargué de codificar toda la página y darle vida al diseño. Me encanta proponer ideas visuales, armar la estructura paso a paso y ver cómo cobra forma nuestro proyecto con la estética de Snoopy.',
+        extra: 'Mi forma de comunicarme: soy asertiva y abierta; me gusta preguntar cómo se ve cada cambio, escuchar sugerencias sin tomarlas a mal y llegar a acuerdos claros.'
+      },
+      woodstock: {
+        tag: '🐤 WOODSTOCK · CONTENIDO E IDEAS',
+        name: 'Nombre de tu amiga',
+        text: 'Yo aporté la información clave de los temas, ayudé a organizar las ideas y estuve ahí apoyando cada avance. Juntas decidimos la temática, elegimos las imágenes y revisamos que todo tuviera sentido.',
+        extra: 'Mi forma de comunicarme: me gusta ser sincera y constructiva; digo con respeto qué ideas funcionan súper bien y cuáles podemos ajustar para que el trabajo quede impecable.'
+      }
+    };
+
+    const characterButtons = document.querySelectorAll('.character-card');
+    const bottomPanel = document.getElementById('characterBottomPanel');
+    const bottomRoleTag = document.getElementById('bottomRoleTag');
+    const bottomPersonName = document.getElementById('bottomPersonName');
+    const bottomPersonText = document.getElementById('bottomPersonText');
+    const bottomPersonExtra = document.getElementById('bottomPersonExtra');
+    const closeBottomInfo = document.getElementById('closeBottomInfo');
+
+    let selectedPerson = null;
+
+    function hideBottomInfo() {
+      selectedPerson = null;
+      bottomPanel.classList.remove('show');
+      characterButtons.forEach(btn => {
+        btn.classList.remove('is-selected');
+        btn.setAttribute('aria-pressed', 'false');
+      });
+    }
+
+    characterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-person');
+
+        if (selectedPerson === key) {
+          hideBottomInfo();
+          return;
+        }
+
+        selectedPerson = key;
+        const info = peopleData[key];
+
+        characterButtons.forEach(b => {
+          b.classList.remove('is-selected');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.classList.add('is-selected');
+        btn.setAttribute('aria-pressed', 'true');
+
+        bottomRoleTag.textContent = info.tag;
+        bottomPersonName.textContent = info.name;
+        bottomPersonText.textContent = info.text;
+        bottomPersonExtra.textContent = info.extra;
+        bottomPanel.classList.add('show');
+      });
+    });
+
+    closeBottomInfo.addEventListener('click', hideBottomInfo);
+  </script>
+
+<footer class="peanuts-footer">
+    <p>Comunicación Asertiva · Karol & Mariana (Snoopy & Woodstock)</p>
+    <small>Proyecto de formación — Todos los derechos reservados</small>
+  </footer>
+
+</body>
+</html>

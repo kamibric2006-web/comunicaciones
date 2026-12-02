@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REFLEXION - COMUNICACION ASERTIVA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <div class="reading-progress-wrap">
+    <div class="reading-progress-bar" id="readingProgress"></div>
+  </div>
+
+  
+  <div class="top-pink-bar"></div>
+
+  
+  <header class="navbar">
+    <div class="brand-badge">
+      <span>✦ COMUNICACIÓN</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">INICIO</a>
+      <a href="tematica.html">TEMATICA</a>
+      <a href="nosotras.html">NOSOTRAS</a>
+      <a href="evidencias.html">EVIDENCIAS</a>
+      <a href="reflexion.html" class="active-link">REFLEXION</a>
+    </nav>
+
+    <button class="menu-icon" id="menuToggle" aria-label="Abrir panel">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="header-line"></div>
+
+  
+  <aside class="side-panel" id="sidePanel">
+    <div class="panel-header">
+      <span>RINCÓN DE CHARLA</span>
+      <button class="close-panel" id="closePanel" aria-label="Cerrar panel">✕</button>
+    </div>
+
+    <div class="panel-tip-box">
+      <span class="panel-mini-label">TIP DEL DÍA</span>
+      <p id="panelTipText">Decir "no" o pedir ayuda a tiempo también es comunicarte bien.</p>
+      <button type="button" class="panel-action-btn" id="nextTipBtn">Otro tip ↻</button>
+    </div>
+
+    <div class="panel-compare-box">
+      <span class="panel-mini-label">EN LA VIDA REAL</span>
+      <p class="msg-before">X "No entendiste nada, hazlo otra vez."</p>
+      <p class="msg-after">✔ "¿Revisamos juntos esta parte para que quede claro?"</p>
+    </div>
+  </aside>
+
+  
+  <main id="reflexion" class="tematica-section">
+
+    <div class="tematica-header anim-fade-up">
+      <span class="tematica-badge">✦ CIERRE DE TRIMESTRE</span>
+      <h2>REFLEXIÓN FINAL</h2>
+      <p>
+        Lo que cada una se lleva de esta competencia de comunicaciones al finalizar el trimestre y cómo se aplica en el desarrollo de software y en equipo.
+      </p>
+
+      
+      <div class="evidencia-filters">
+        <button type="button" class="filter-btn is-active" data-ref-filter="all">Ambas (2)</button>
+        <button type="button" class="filter-btn" data-ref-filter="karol">🐾 Karol (Snoopy)</button>
+        <button type="button" class="filter-btn" data-ref-filter="mariana">🐤 Mariana (Woodstock)</button>
+      </div>
+    </div>
+
+    
+    <div class="tematica-grid reflexion-duo-grid">
+
+      
+      <article class="snoopy-topic-card reflexion-card anim-fade-up" data-ref-owner="karol">
+        <div class="reflexion-badge-top">
+          <span class="think-tag">🐾 SNOOPY · KAROL BRICEÑO</span>
+          <span class="pill-tag">TRIMESTRE</span>
+        </div>
+        <img src="/img/kkkk.jpg" alt="Reflexión de Karol" class="topic-snoopy-img float-slow">
+        <h3>Mi aprendizaje al cerrar el trimestre</h3>
+        <p>
+          Este trimestre me dejó muy claro que saber programar o tener ideas no basta si no sabemos comunicarlas bien[cite: 2]. Aprendí a explicar lo que necesito con más calma, a escuchar sin asumir cosas de entrada y a pedir ayuda o aclarar dudas a tiempo. En el desarrollo de software esto es clave para entender bien los requisitos, dar y recibir feedback sin chocar y acordar tiempos realistas sin prometer de más[cite: 2].
+        </p>
+        <div class="quote-highlight">
+          "Hablar claro a tiempo ahorra horas de enredos y retrabajos."
+        </div>
+      </article>
+
+      
+      <article class="snoopy-topic-card reflexion-card anim-fade-up" data-ref-owner="mariana" style="animation-delay: 0.12s;">
+        <div class="reflexion-badge-top">
+          <span class="think-tag">🐤 WOODSTOCK · MARIANA</span>
+          <span class="pill-tag">TRIMESTRE</span>
+        </div>
+        <img src="/img/mmm.jpg" alt="Reflexión de Mariana" class="topic-snoopy-img float-slow">
+        <h3>Mi aprendizaje al cerrar el trimestre</h3>
+        <p>
+          Para mí lo más valioso de la competencia fue notar cuánto cambia un trabajo cuando hay respeto, escucha y franqueza[cite: 2]. Aprendí a expresar mis ideas y observaciones con seguridad pero con buen trato, a resolver diferencias sin enredos y a valorar la comunicación no verbal y el tono en cada conversación[cite: 2]. En equipo y con clientes, hablar claro evita malos entendidos y hace que todos avancemos mejor[cite: 2].
+        </p>
+        <div class="quote-highlight">
+          "La seguridad sin maltrato y la escucha real hacen mejores equipos."
+        </div>
+      </article>
+
+    </div>
+
+    
+    <div class="tematica-header anim-fade-up" style="margin-top: 52px;">
+      <span class="tematica-badge">✦ TOCA CADA PILAR PARA VER SU EJEMPLO</span>
+      <h2>LO QUE SE QUEDA EN EL DESARROLLO DE SOFTWARE</h2>
+      <p>Haz clic en cada tarjeta para ver cómo se aplica en proyectos y equipos[cite: 2].</p>
+    </div>
+
+    <div class="tematica-grid">
+      <button type="button" class="snoopy-topic-card pillar-btn" data-pillar="requisitos">
+        <h3>Requisitos sin enredos</h3>
+        <p class="pillar-summary">Toca para ver ejemplo en software</p>
+        <div class="pillar-detail">
+          Confirmar con preguntas claras qué espera el usuario o el equipo evita programar algo distinto a lo que se necesita[cite: 2].
+        </div>
+      </button>
+
+      <button type="button" class="snoopy-topic-card pillar-btn" data-pillar="feedback">
+        <h3>Feedback y conflictos sanos</h3>
+        <p class="pillar-summary">Toca para ver ejemplo en software</p>
+        <div class="pillar-detail">
+          Señalar un error o desacuerdo sobre el código o el diseño enfocándose en mejorar el resultado, no en atacar a la persona[cite: 2].
+        </div>
+      </button>
+
+      <button type="button" class="snoopy-topic-card pillar-btn" data-pillar="tiempos">
+        <h3>Clientes, plazos y recursos</h3>
+        <p class="pillar-summary">Toca para ver ejemplo en software</p>
+        <div class="pillar-detail">
+          Comunicar con honestidad qué alcanza en el tiempo disponible y negociar prioridades evita promesas imposibles y estrés[cite: 2].
+        </div>
+      </button>
+    </div>
+
+    
+    <div class="reto-note-card anim-fade-up">
+      <span class="tematica-badge">✎ LO QUE NOS QUEDA COMO EQUIPO</span>
+      <h3>Comunicación asertiva más allá del trimestre</h3>
+      <p>
+        Al terminar este proceso sentimos que nuestra forma de trabajar juntas maduró: nos entendemos mejor, cuidamos el trato cuando hay cambios o ajustes y aplicamos la comunicación asertiva tanto en lo académico como en lo técnico[cite: 2]. Es una habilidad que vamos a seguir usando en cada proyecto de software y en cualquier equipo del que hagamos parte[cite: 2].
+      </p>
+    </div>
+
+    
+    <div class="snoopy-argue-box anim-fade-up">
+      <div class="snoopy-argue-text">
+        <span class="argue-tag">☝ CIERRE</span>
+        <h3>¿En qué se nota lo aprendido?</h3>
+        <p>
+          "Cuando hay confianza, claridad y respeto al hablar, los problemas se resuelven más rápido y el trabajo en equipo deja de ser un peso para convertirse en algo que se disfruta."
+        </p>
+      </div>
+      <img src="/img/gafas.jpg" alt="Snoopy argumentando" class="snoopy-argue-img float-slow">
+    </div>
+
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sidePanel = document.getElementById('sidePanel');
+    const closePanel = document.getElementById('closePanel');
+    const nextTipBtn = document.getElementById('nextTipBtn');
+    const panelTipText = document.getElementById('panelTipText');
+
+    const tips = [
+      'Decir "no" o pedir ayuda a tiempo también es comunicarte bien.',
+      'A veces el problema no es lo que dices, sino el tono con el que lo escribes.',
+      'Escuchar de verdad significa esperar a entender antes de responder.',
+      'Preguntar "¿me expliqué bien?" evita más enredos de los que parece.'
+    ];
+    let tipIndex = 0;
+
+    menuToggle.addEventListener('click', () => {
+      sidePanel.classList.toggle('open');
+    });
+
+    closePanel.addEventListener('click', () => {
+      sidePanel.classList.remove('open');
+    });
+
+    nextTipBtn.addEventListener('click', () => {
+      tipIndex = (tipIndex + 1) % tips.length;
+      panelTipText.textContent = tips[tipIndex];
+    });
+
+    
+    const readingProgress = document.getElementById('readingProgress');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      readingProgress.style.width = `${progress}%`;
+    });
+
+    
+    const refFilterBtns = document.querySelectorAll('[data-ref-filter]');
+    const refCards = document.querySelectorAll('[data-ref-owner]');
+
+    refFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-ref-filter');
+        refFilterBtns.forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        refCards.forEach(card => {
+          const owner = card.getAttribute('data-ref-owner');
+          if (filter === 'all' || filter === owner) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Tarjetas interactivas de pilares del software
+    const pillarBtns = document.querySelectorAll('.pillar-btn');
+    pillarBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.classList.toggle('is-open');
+      });
+    });
+  </script>
+
+<footer class="peanuts-footer">
+    <p>Comunicación Asertiva · Karol & Mariana (Snoopy & Woodstock)</p>
+    <small>Proyecto de formación — Todos los derechos reservados</small>
+  </footer>
+
+</body>
+</html>

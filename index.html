@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COMUNICACION ASERTIVA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <div class="top-pink-bar"></div>
+
+  
+  <header class="navbar">
+    <div class="brand-badge">
+      <span>✦ COMUNICACIÓN</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active-link">INICIO</a>
+      <a href="tematica.html">TEMATICA</a>
+      <a href="nosotras.html">NOSOTRAS</a>
+      <a href="evidencias.html">EVIDENCIAS</a>
+      <a href="reflexion.html">REFLEXION</a>
+    </nav>
+
+    
+    <button class="menu-icon" id="menuToggle" aria-label="Abrir panel">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="header-line"></div>
+
+  
+  <aside class="side-panel" id="sidePanel">
+    <div class="panel-header">
+      <span>RINCÓN DE CHARLA</span>
+      <button class="close-panel" id="closePanel" aria-label="Cerrar panel">✕</button>
+    </div>
+
+    <div class="panel-tip-box">
+      <span class="panel-mini-label">TIP DEL DÍA</span>
+      <p id="panelTipText">Decir "no" o pedir ayuda a tiempo también es comunicarte bien.</p>
+      <button type="button" class="panel-action-btn" id="nextTipBtn">Otro tip ↻</button>
+    </div>
+
+    <div class="panel-compare-box">
+      <span class="panel-mini-label">EN LA VIDA REAL</span>
+      <p class="msg-before">X "No entendiste nada, hazlo otra vez."</p>
+      <p class="msg-after">✔ "¿Revisamos juntos esta parte para que quede claro?"</p>
+    </div>
+
+    <div class="panel-controls">
+      <button type="button" class="panel-action-btn" id="toggleCarouselBtn">Pausar / Mover fotos</button>
+    </div>
+  </aside>
+
+  
+  <main id="inicio" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-text-col">
+        <h1 class="main-title">COMUNICACIÓN<br>ASERTIVA</h1>
+
+        <a href="reto.html" class="cta-btn">RETO</a>
+
+        <p class="hero-description">
+          Para nosotros, comunicarse no es solo hablar o mandar un mensaje, sino lograr que la otra persona entienda de verdad lo que queremos decir y saber escucharla.
+        </p>
+      </div>
+
+      <div class="hero-image-col">
+        <img src="./img/What’s Your Valentine’s Day Horror Story_.gif" alt="Snoopy y Woodstock bajo el árbol" class="hero-snoopy">
+      </div>
+    </div>
+
+    <!-- Carrusel -->
+    <div class="carousel-row">
+      <button class="arrow-circle" aria-label="Anterior">‹</button>
+
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+          <a href="tematica.html" class="thumb-box">
+            <img src="./img/snoopy.jpg" alt="Snoopy con corazón">
+          </a>
+          <a href="tematica.html" class="thumb-box thumb-active">
+            <img src="./img/pink snoopy aesthetic.jpg" alt="Snoopy descansando">
+          </a>
+          <a href="nosotras.html" class="thumb-box">
+            <img src="./img/hehe snoopy.jpg" alt="Snoopy sonriendo">
+          </a>
+
+          <a href="tematica.html" class="thumb-box">
+            <img src="./img/snoopy.jpg" alt="Snoopy con corazón">
+          </a>
+          <a href="tematica.html" class="thumb-box thumb-active">
+            <img src="./img/pink snoopy aesthetic.jpg" alt="Snoopy descansando">
+          </a>
+          <a href="nosotras.html" class="thumb-box">
+            <img src="./img/hehe snoopy.jpg" alt="Snoopy sonriendo">
+          </a>
+        </div>
+      </div>
+
+      <button class="arrow-circle" aria-label="Siguiente">›</button>
+    </div>
+  </main>
+
+  <footer class="peanuts-footer">
+    <p>Comunicación Asertiva · Karol & Mariana (Snoopy & Woodstock)</p>
+    <small>Proyecto de formación — Todos los derechos reservados</small>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const sidePanel = document.getElementById('sidePanel');
+    const closePanel = document.getElementById('closePanel');
+    const nextTipBtn = document.getElementById('nextTipBtn');
+    const panelTipText = document.getElementById('panelTipText');
+    const toggleCarouselBtn = document.getElementById('toggleCarouselBtn');
+    const carouselTrack = document.querySelector('.carousel-track');
+
+    const tips = [
+      'Decir "no" o pedir ayuda a tiempo también es comunicarte bien.',
+      'A veces el problema no es lo que dices, sino el tono con el que lo escribes.',
+      'Escuchar de verdad significa esperar a entender antes de responder.',
+      'Preguntar "¿me expliqué bien?" evita más enredos de los que parece.'
+    ];
+    let tipIndex = 0;
+
+    menuToggle.addEventListener('click', () => {
+      sidePanel.classList.toggle('open');
+    });
+
+    closePanel.addEventListener('click', () => {
+      sidePanel.classList.remove('open');
+    });
+
+    nextTipBtn.addEventListener('click', () => {
+      tipIndex = (tipIndex + 1) % tips.length;
+      panelTipText.textContent = tips[tipIndex];
+    });
+
+    let paused = false;
+    toggleCarouselBtn.addEventListener('click', () => {
+      paused = !paused;
+      carouselTrack.style.animationPlayState = paused ? 'paused' : 'running';
+    });
+  </script>
+
+</body>
+</html>
