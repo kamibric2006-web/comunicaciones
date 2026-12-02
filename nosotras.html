@@ -8,10 +8,8 @@
 </head>
 <body>
 
-  
   <div class="top-pink-bar"></div>
 
-  
   <header class="navbar">
     <div class="brand-badge">
       <span>✦ COMUNICACIÓN</span>
@@ -34,7 +32,6 @@
 
   <div class="header-line"></div>
 
-  
   <aside class="side-panel" id="sidePanel">
     <div class="panel-header">
       <span>RINCÓN DE CHARLA</span>
@@ -54,10 +51,8 @@
     </div>
   </aside>
 
-  
   <main id="nosotras" class="tematica-section">
 
-    
     <section class="duo-intro-card">
       <div class="duo-text-col">
         <span class="tematica-badge">✦ TRABAJO EN EQUIPO</span>
@@ -68,11 +63,10 @@
       </div>
 
       <div class="duo-img-col">
-        <img src="/img/Snoopy and Woodstock Smart.jpg" alt="Snoopy y Woodstock juntos" class="duo-floating-img">
+        <img src="./img/Snoopy and Woodstock Smart.jpg" alt="Snoopy y Woodstock juntos" class="duo-floating-img">
       </div>
     </section>
 
-    
     <div class="tematica-header" style="margin-top: 48px;">
       <span class="tematica-badge">✦ PRESIONA UN PERSONAJE PARA CONOCERNOS</span>
       <h2>NUESTRO DÚO: SNOOPY & WOODSTOCK</h2>
@@ -81,19 +75,17 @@
 
     <div class="duo-selector-grid">
 
-      
       <button type="button" class="character-card" data-person="snoopy" aria-pressed="false">
         <div class="character-avatar-wrap">
-          <img src="/img/[2813] Avatar 𓂃꙳⋆.jpg" alt="Snoopy - Karol" class="character-avatar">
+          <img src="./img/[2813] Avatar 𓂃꙳⋆.jpg" alt="Snoopy - Karol" class="character-avatar">
         </div>
         <span class="think-tag">🐾 SNOOPY</span>
         <h3>Karol Briceño</h3>
       </button>
 
-      
       <button type="button" class="character-card" data-person="woodstock" aria-pressed="false">
         <div class="character-avatar-wrap">
-          <img src="/img/[2813] Avatar 𓂃꙳⋆ (1).jpg" alt="Woodstock - Amiga" class="character-avatar">
+          <img src="./img/[2813] Avatar 𓂃꙳⋆ (1).jpg" alt="Woodstock - Mariana" class="character-avatar">
         </div>
         <span class="think-tag">🐤 WOODSTOCK</span>
         <h3>Mariana Hoyos</h3>
@@ -101,7 +93,6 @@
 
     </div>
 
-    
     <div class="character-bottom-panel" id="characterBottomPanel">
       <div class="bottom-info-header">
         <span class="argue-tag" id="bottomRoleTag">🐾 SNOOPY</span>
@@ -112,7 +103,6 @@
       <p id="bottomPersonExtra" class="bottom-extra-note"></p>
     </div>
 
-   
     <div class="tematica-header" style="margin-top: 54px;">
       <span class="tematica-badge">✦ NUESTRO ESTILO</span>
       <h2>¿CÓMO ES NUESTRA COMUNICACIÓN?</h2>
@@ -142,7 +132,6 @@
       </article>
     </div>
 
-    
     <div class="reto-note-card">
       <span class="tematica-badge">✎ LO QUE NOS FUNCIONA</span>
       <h3>Dos cabezas pensando y comunicándose bien</h3>
@@ -152,6 +141,11 @@
     </div>
 
   </main>
+
+  <footer class="peanuts-footer">
+    <p>Comunicación Asertiva · Karol & Mariana (Snoopy & Woodstock)</p>
+    <small>Proyecto de formación — Todos los derechos reservados</small>
+  </footer>
 
   <script>
     const menuToggle = document.getElementById('menuToggle');
@@ -181,7 +175,6 @@
       panelTipText.textContent = tips[tipIndex];
     });
 
-    
     const peopleData = {
       snoopy: {
         tag: '🐾 SNOOPY · DESARROLLO Y ESTRUCTURA',
@@ -191,7 +184,7 @@
       },
       woodstock: {
         tag: '🐤 WOODSTOCK · CONTENIDO E IDEAS',
-        name: 'Nombre de tu amiga',
+        name: 'Mariana Hoyos',
         text: 'Yo aporté la información clave de los temas, ayudé a organizar las ideas y estuve ahí apoyando cada avance. Juntas decidimos la temática, elegimos las imágenes y revisamos que todo tuviera sentido.',
         extra: 'Mi forma de comunicarme: me gusta ser sincera y constructiva; digo con respeto qué ideas funcionan súper bien y cuáles podemos ajustar para que el trabajo quede impecable.'
       }
@@ -245,11 +238,6 @@
 
     closeBottomInfo.addEventListener('click', hideBottomInfo);
   </script>
-
-<footer class="peanuts-footer">
-    <p>Comunicación Asertiva · Karol & Mariana (Snoopy & Woodstock)</p>
-    <small>Proyecto de formación — Todos los derechos reservados</small>
-  </footer>
 
 </body>
 </html>
